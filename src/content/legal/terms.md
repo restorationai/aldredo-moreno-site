@@ -55,3 +55,16 @@ Questions about these terms can be directed to elcabimero1971@gmail.com or (432)
 ACS Enterprise is committed to making this website usable by everyone, including people who rely on assistive technologies such as screen readers, keyboard navigation, or display magnification. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at the AA conformance level, and the site has been built with semantic markup and contrast ratios intended to support those standards.
 
 If you encounter a barrier, a page that does not read correctly with a screen reader, an image without a useful description, or a form that is difficult to complete, please let us know. You can reach us by email at elcabimero1971@gmail.com or by phone at (432) 847-4704. We will make a good-faith effort to address reported issues within a reasonable timeframe. If you need information from this site in an alternative format in the meantime, call us directly and we will assist you.
+
+## SMS / Text Messaging Terms
+
+ACS Enterprise runs a customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** ACS Enterprise customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (432) 847-4704 or email am@theacsenterprises.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).

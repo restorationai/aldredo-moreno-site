@@ -22,11 +22,19 @@ When you reach out through our contact form, request an estimate, or call us dir
 
 ## How We Use Your Information
 
-Every piece of information you share is used for one purpose: helping you. That means responding to your inquiry, scheduling an on-site estimate, coordinating the scope of work, and, when you authorize it, communicating with your insurance carrier on your behalf. We do not use your contact information for marketing lists, third-party promotions, or any purpose unrelated to your service request.
+Every piece of information you share is used for one purpose: helping you. That means responding to your inquiry, scheduling an on-site estimate, coordinating the scope of work, and, when you authorize it, communicating with your insurance carrier on your behalf. We only contact you about your request or services you asked about, and we do not third-party promotions, or any purpose unrelated to your service request.
 
 ## How We Share Your Information
 
 We do not sell, rent, or trade your personal information. The only time your information leaves our hands is when you explicitly authorize us to coordinate with your insurance carrier or a third-party subcontractor necessary to complete your restoration work. In those cases, we share only what is required, claim number, loss documentation, contact details, and only with parties bound by their own professional and legal obligations to protect it.
+
+## Text Messaging and Mobile Information
+
+ACS Enterprise sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from ACS Enterprise. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (432) 847-4704. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. ACS Enterprise collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
 
 ## Data Retention
 
