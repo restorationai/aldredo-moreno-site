@@ -71,4 +71,4 @@ If wind just tore into a roof or siding near Andrews, Midland, or anywhere else 
 
 **About ACS Enterprise**
 
-ACS Enterprise is a licensed and insured, locally owned restoration company serving Midland, Andrews, and the surrounding Permian Basin since 2019. Their crews handle storm damage restoration, emergency water removal, water damage restoration, sewage cleanup, and junk and debris removal across West Texas. Work is documented with photos and a written scope at every job to support insurance claims.
+ACS Enterprise is a licensed and insured, locally owned restoration company serving Midland, Andrews, and the surrounding Permian Basin since 2019. Their crews handle [storm damage restoration](/services/storm-damage-restoration/), emergency water removal, water damage restoration, sewage cleanup, and junk and debris removal across West Texas. Work is documented with photos and a written scope at every job to support insurance claims.
