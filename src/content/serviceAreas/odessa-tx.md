@@ -23,7 +23,7 @@ ACS Enterprise handles water damage restoration, sewage cleanup, storm damage cl
 
 ## Restoration emergencies common in Odessa
 
-Odessa sits in the Permian Basin where the climate runs to extremes. Summer thunderstorms can drop inches of rain in under an hour onto ground that is too dry and compacted to absorb it quickly, pushing water through garage doors, under exterior doors, and into finished spaces before a homeowner can react. Winter is the other pressure point: when temperatures drop sharply, supply lines in exterior walls and under-insulated crawl spaces freeze and burst, and the damage is often hidden behind drywall until a ceiling starts to sag or a floor starts to buckle. The housing stock in many Odessa neighborhoods was built during the mid-century oil booms, meaning galvanized and early copper plumbing is still common, and those systems fail at joints and fittings under the stress of a hard freeze. Flat and low-slope roofs on commercial and industrial properties throughout the area are also a recurring source of interior water intrusion after heavy rain.
+Odessa sits in the Permian Basin where the climate runs to extremes. Summer thunderstorms can drop inches of rain in under an hour onto ground that is too dry and compacted to absorb it quickly, pushing water through garage doors, under exterior doors, and into finished spaces before a homeowner can react. Winter is the other pressure point: when temperatures drop sharply, supply lines in exterior walls and under-insulated crawl spaces freeze and burst, and the damage is often hidden behind drywall until a ceiling starts to sag or a floor starts to buckle. The housing stock in many Odessa neighborhoods was built during the mid-century oil booms, meaning galvanized and early copper plumbing is still common, and those systems fail at joints and fittings under the stress of a hard freeze. Flat and low-slope roofs on commercial and industrial properties throughout the area are also a recurring source of interior water intrusion after heavy rain, which is where [commercial water damage restoration](/services/commercial-restoration/) comes in.
 
 ## Services we provide in Odessa
 
@@ -41,7 +41,7 @@ Permian Basin storms arrive fast and leave debris across roofs, yards, and drive
 
 ### Carpet cleaning
 
-Odessa's dust and caliche grit work deep into carpet fibers, and a water loss accelerates that problem by wicking soil upward as the carpet dries. Hot-water extraction removes both the residual moisture and the embedded grit before mold has a chance to take hold in the backing.
+Odessa's dust and caliche grit work deep into carpet fibers, and a water loss accelerates that problem by wicking soil upward as the carpet dries. Hot-water extraction removes both the residual moisture and the embedded grit before mold has a chance to take hold in the backing. See [carpet cleaning in Odessa](/service-areas/odessa-tx/carpet-cleaning/) for details.
 
 ### Air duct cleaning
 

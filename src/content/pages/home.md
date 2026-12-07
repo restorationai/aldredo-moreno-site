@@ -19,7 +19,7 @@ When water backs up through a drain, a pipe bursts behind the wall, or a storm p
 
 ## Services we handle
 
-**Water damage restoration and cleanup:** Standing water is only the first problem. Moisture wicks into drywall, insulation, and subfloor within hours, and what looks dry at the surface can stay saturated underneath for days. The work involves extraction, drying, and monitoring until readings confirm the structure is genuinely dry.
+**Water damage restoration and cleanup:** Standing water is only the first problem. Moisture wicks into drywall, insulation, and subfloor within hours, and what looks dry at the surface can stay saturated underneath for days. The work involves extraction, drying, and monitoring until readings confirm the structure is genuinely dry. For offices, retail spaces, and other business properties, see [commercial water damage restoration](/services/commercial-restoration/).
 
 **Sewage cleanup:** A sewage backup is a health hazard, not just a mess. Contaminated water requires containment, proper removal, and thorough cleaning of every affected surface before the space is safe to use again.
 
