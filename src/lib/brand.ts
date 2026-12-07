@@ -59,7 +59,7 @@ export const brand = {
   imagesBase: "https://images.theacsenterprises.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-VJ2TMV7V6L",
   clarityProjectId: "zkt0pvfb3k",
   logoUrl: "/images/logo.png",
   licenseNumbers: [] as string[],
