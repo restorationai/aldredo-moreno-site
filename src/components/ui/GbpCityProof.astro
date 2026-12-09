@@ -17,8 +17,8 @@ const hasRating = rating !== "" && count !== "";
 const reviews = brand.gbpReviews || [];
 const review = hasRating && reviews.length > 0 ? reviews[cityHash(city) % reviews.length] : undefined;
 const heading = isHqCity(city)
-  ? `Headquartered right here in ${city} — ★ ${rating} · ${count} Google reviews`
-  : `Serving ${city} from our ${brand.primaryCity} headquarters — ★ ${rating} · ${count} Google reviews`;
+  ? `Headquartered right here in ${city}: ★ ${rating} · ${count} Google reviews`
+  : `Serving ${city} from our ${brand.primaryCity} headquarters: ★ ${rating} · ${count} Google reviews`;
 // cid FIRST (2026-09-19, ACS "this link is dead"): hidden-address SABs
 // often don't resolve through the placeid reviews viewer; maps?cid= is the
 // mapsUri Google itself hands back in GBP metadata and always lands.
@@ -42,7 +42,7 @@ const reviewsUrl = brand.googleCid
         {review && (
           <blockquote class="m-0 mt-4 p-0 border-0 text-dark-700 text-sm leading-relaxed">
             “{review.text}”
-            <span class="text-dark-700/70 font-bold"> — {review.author}{review.when ? `, ${review.when}` : ""}</span>
+            <span class="text-dark-700/70 font-bold">{review.author}{review.when ? `, ${review.when}` : ""}</span>
           </blockquote>
         )}
         {reviewsUrl && (

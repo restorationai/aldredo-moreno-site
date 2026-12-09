@@ -55,12 +55,12 @@ Typical costs for residential HVAC duct cleaning run from a few hundred dollars 
 
 | Scenario | Typical industry range |
 |---|---|
-| Small home, single system, standard cleaning | $300 – $500 |
-| Average home (2,000–3,000 sq ft), single system | $450 – $800 |
-| Large home or dual-zone system | $700 – $1,200 |
-| Air handler and coil cabinet cleaning added | $100 – $250 additional |
-| Antimicrobial sanitization (post-cleaning) | $150 – $300 additional |
-| Dryer vent cleaning (standalone or add-on) | $100 – $200 |
+| Small home, single system, standard cleaning | $300 to $500 |
+| Average home (2,000–3,000 sq ft), single system | $450 to $800 |
+| Large home or dual-zone system | $700 to $1,200 |
+| Air handler and coil cabinet cleaning added | $100 to $250 additional |
+| Antimicrobial sanitization (post-cleaning) | $150 to $300 additional |
+| Dryer vent cleaning (standalone or add-on) | $100 to $200 |
 
 Every property is different, and ACS Enterprise provides a written scope of work before any cleaning begins so there are no surprises. Routine duct cleaning is generally not covered by homeowners insurance; however, if contamination resulted from a covered loss, such as smoke infiltration from a fire or debris from a storm that breached the system, your carrier may cover the cleaning as part of that claim, and ACS Enterprise handles the documentation.
 
