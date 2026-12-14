@@ -79,7 +79,7 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.9",
-  gbpReviewCount: "374",
+  gbpReviewCount: "376",
   gbpReviews: [
     { author: "Alex", rating: 5, text: "Alfredo and his team got to the house to fix a water leak very quickly. They immediately got to work and found where the water was sitting and promptly got the flooring up and started the drying process. He personally checked in everyday to make sure the drying was going good and kept in…", when: "December 2026" },
     { author: "Tara", rating: 5, text: "Very attentive, timely and hard workers. Great job!", when: "December 2026" },
