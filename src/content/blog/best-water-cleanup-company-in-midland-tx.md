@@ -62,7 +62,7 @@ Flood Masters is listed as a contractor at 1106 Johnston St in Midland, with a 5
 
 | Company | Google Rating | Reviews | 24/7 Emergency | |
 |---|---|---|---|---|
-| ACS Enterprise | 4.9 | 374 | Yes | Yes |
+| ACS Enterprise | 4.9 | 376 | Yes | Yes |
 | ServiceMaster by A-Town/Hi-Tech - Midland | 4.8 | 25 | Not listed | Not listed |
 | SERVPRO of Midland Odessa | 3.9 | 17 | Not listed | Not listed |
 | Clean-Co Systems | 4.3 | 8 | Not listed | Not listed |
