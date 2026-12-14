@@ -4,11 +4,13 @@
     "HVAC Cleaning"
   ],
   "basement-flooding-cleanup": [
-    "Basement Flood Cleanup"
+    "Basement Flood Cleanup",
+    "Flooded Basement Cleanup"
   ],
   "carpet-cleaning": [
     "Carpet & Upholstery Cleaning",
     "Carpet Cleaning Method",
+    "Carpet Stain Removal",
     "Carpets & Upholstery",
     "Deep Cleaning",
     "Pet Stain, Odor & Urine Removal",
@@ -23,6 +25,7 @@
   ],
   "emergency-water-removal": [
     "Emergency Water Cleanup",
+    "Flood Water Removal",
     "Standing Water Removal",
     "Water Extraction"
   ],
