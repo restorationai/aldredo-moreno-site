@@ -56,12 +56,12 @@ Typical costs vary significantly based on the size of the loss, the water catego
 
 | Scenario | Typical industry range |
 |---|---|
-| Single room, clean water (Category 1) | $1,200 – $3,500 |
-| Multi-room, clean water | $3,500 – $7,500 |
-| Category 2 loss (gray water), single room | $3,000 – $6,000 |
-| Category 3 loss (sewage or floodwater) | $7,000 – $20,000+ |
-| Crawl space or basement flooding | $5,000 – $15,000 |
-| Hardwood floor drying in place | $2,000 – $5,000 |
+| Single room, clean water (Category 1) | $1,200 to $3,500 |
+| Multi-room, clean water | $3,500 to $7,500 |
+| Category 2 loss (gray water), single room | $3,000 to $6,000 |
+| Category 3 loss (sewage or floodwater) | $7,000 to $20,000+ |
+| Crawl space or basement flooding | $5,000 to $15,000 |
+| Hardwood floor drying in place | $2,000 to $5,000 |
 
 Homeowners insurance typically covers sudden and accidental water losses, such as a burst pipe or appliance failure, but generally excludes gradual leaks and rising groundwater. ACS Enterprise works with all major insurance carriers and handles the claim documentation on your behalf.
 

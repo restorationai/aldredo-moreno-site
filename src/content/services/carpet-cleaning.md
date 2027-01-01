@@ -55,12 +55,12 @@ Typical costs for professional carpet cleaning depend on square footage, soil le
 
 | Scenario | Typical industry range |
 |---|---|
-| Single room, lightly soiled | $75 – $150 |
-| Whole home (3–4 bedrooms), standard cleaning | $200 – $450 |
-| Whole home with pet treatment and enzyme application | $350 – $700 |
-| Heavy stain removal (multiple set-in stains) | $100 – $250 add-on |
-| Commercial space, encapsulation maintenance clean | $0.10 – $0.25 per sq ft |
-| Commercial space, full hot-water extraction | $0.20 – $0.50 per sq ft |
+| Single room, lightly soiled | $75 to $150 |
+| Whole home (3–4 bedrooms), standard cleaning | $200 to $450 |
+| Whole home with pet treatment and enzyme application | $350 to $700 |
+| Heavy stain removal (multiple set-in stains) | $100 to $250 add-on |
+| Commercial space, encapsulation maintenance clean | $0.10 to $0.25 per sq ft |
+| Commercial space, full hot-water extraction | $0.20 to $0.50 per sq ft |
 
 Every job is different, fiber type, contamination level, and access all affect the final scope. ACS Enterprise provides a written estimate before work begins so there are no surprises. Homeowners insurance typically covers carpet cleaning only when the soiling is the direct result of a covered loss (water damage, fire, or a covered backup event), routine cleaning and pet damage are generally excluded.
 

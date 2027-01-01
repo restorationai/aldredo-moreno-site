@@ -81,7 +81,7 @@ A cleaning technician's wand pulls surface moisture; it's not built to dry a sat
 
 If you're not sure which situation you're in, a quick look from a [water damage restoration](/services/water-damage-restoration/) crew before you book a standard cleaning can save you from paying twice.
 
-Most Midland carpet cleaning jobs are straightforward once you know what's actually being priced. [Call ACS Enterprise at (432) 847-4704](tel:+14328474704) to get a straight quote for your square footage, or request an estimate through the [carpet cleaning page](/services/carpet-cleaning/) if you'd rather start online.
+Most Midland carpet cleaning jobs are straightforward once you know what's actually being priced. [Call ACS Enterprise at (432) 847-4704](tel:+14328474704) to get a straight quote for your square footage, or request an estimate through our [carpet cleaning in Midland](/services/carpet-cleaning/) page if you'd rather start online.
 
 ---
 

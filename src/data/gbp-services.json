@@ -1,14 +1,19 @@
 {
   "air-duct-cleaning": [
     "Air Duct & HVAC Cleaning",
-    "HVAC Cleaning"
+    "HEPA Vacuuming",
+    "HVAC Cleaning",
+    "Indoor Air Quality Testing"
   ],
   "basement-flooding-cleanup": [
-    "Basement Flood Cleanup"
+    "Basement Dehumidification",
+    "Basement Flood Cleanup",
+    "Flooded Basement Cleanup"
   ],
   "carpet-cleaning": [
     "Carpet & Upholstery Cleaning",
     "Carpet Cleaning Method",
+    "Carpet Stain Removal",
     "Carpets & Upholstery",
     "Deep Cleaning",
     "Pet Stain, Odor & Urine Removal",
@@ -21,8 +26,14 @@
     "Commercial Cleaning",
     "Offices Cleaning"
   ],
+  "emergency-board-up": [
+    "Emergency Roof Tarp",
+    "Emergency Roof Tarping",
+    "Window Board Up"
+  ],
   "emergency-water-removal": [
     "Emergency Water Cleanup",
+    "Flood Water Removal",
     "Standing Water Removal",
     "Water Extraction"
   ],
@@ -35,6 +46,7 @@
   "sewage-cleanup": [
     "Basement Sewage Cleanup",
     "Category 3 Water Cleanup",
+    "Disinfection",
     "Sewage Backup Cleanup",
     "Sewage Cleanup & Remediation",
     "Water Damage Sewage Cleanup"
@@ -51,9 +63,13 @@
     "Grout Cleaning",
     "Tile Cleaning"
   ],
+  "upholstery-cleaning": [
+    "Mattress Cleaning"
+  ],
   "water-damage-restoration": [
     "Carpet Water Damage",
     "Carpet Water Extraction",
+    "Dehumidification",
     "Emergency Water Damage Response",
     "Hardwood Floor Water Damage",
     "Laminate Floor Water Damage",
@@ -68,5 +84,8 @@
   ],
   "water-heater-flood-cleanup": [
     "Flood Cleanup"
+  ],
+  "water-leak-detection": [
+    "Leak Detection"
   ]
 }

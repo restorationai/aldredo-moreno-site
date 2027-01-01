@@ -81,7 +81,7 @@ When you're comparing quotes, ask whether the number you were given is extractio
 
 If water is still standing in your home right now, don't wait for a quote before shutting off the source and calling for extraction; every hour adds material cost. [ACS Enterprise](/contact/) answers calls 24/7 across Midland and the Permian Basin and can get extraction equipment moving the same day the call comes in.
 
-Getting water out fast protects both the structure and the insurance claim behind it. See our [first-24-hours checklist](/blog/what-to-do-first-24-hours-water-damage/) for what to document before crews arrive, and request a [written extraction scope](/services/emergency-water-removal/) so you know exactly what's being billed and why.
+Getting water out fast protects both the structure and the insurance claim behind it. See our [first-24-hours checklist](/blog/what-to-do-first-24-hours-water-damage/) for what to document before crews arrive, and request a written scope for [water extraction in Midland](/services/emergency-water-removal/) so you know exactly what's being billed and why.
 
 ---
 
